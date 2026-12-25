@@ -8,14 +8,17 @@ This repo is the source of truth for the personal hub (family, realtor story, co
 
 | Page | File | Notes |
 |------|------|--------|
-| Home | `index.html` | Hero, pillars, contact form |
+| Home | `index.html` | Hero, pillars, booking/contact CTAs |
+| About | `about/index.html` | Identity and service area |
+| Contact | `contact/index.html` | Booking, phone, email, office |
+| Privacy | `privacy/index.html` | What this static site collects |
 | Family | `family.html` | Story with Emily, gallery |
 | Realtor | `realtor.html` | Bio, services, testimonials, listings CTAs |
 | Community | `community.html` | Parade, AOH, St. Baldrick’s |
 | Buy | `buy.html` | Buyer intake form (`lead_type=Buyer`) |
 | Sell | `sell.html` | Valuation request (`lead_type=Seller`) |
 
-Also present: `.nojekyll`, `CNAME` → `bryandunleavy.com`, `images/`.
+Also present: `.nojekyll`, `CNAME` → `bryandunleavy.com`, `images/`, `llms.txt`, `robots.txt`, `sitemap.xml`, `og.png`.
 
 ## GitHub Pages setup
 
@@ -32,14 +35,11 @@ python -m http.server 8000
 # open http://localhost:8000
 ```
 
-## Forms (Formspree)
+## Booking and contact
 
-Buy, Sell, and the Home contact form post to Formspree placeholders:
+The homepage contact section and header/hero CTAs send people to **[https://book.bryandunleavy.com](https://book.bryandunleavy.com)** for a 15-minute consult call, a 30-minute consult call, or a 60-minute showing. Direct contact remains phone/text `864-357-5375` and email `bryan.dunleavy@exprealty.com`.
 
-- Buy / Sell: `https://formspree.io/f/YOUR_FORM_ID`
-- Home: `https://formspree.io/f/your-form-id`
-
-**Before going live:** create a Formspree form, replace the placeholder ID(s) in the HTML `action` attributes. Until replaced, client-side handlers open a **mailto** draft to `bryan.dunleavy@exprealty.com` so leads are not lost.
+Buy and Sell still post to Formspree placeholders (`https://formspree.io/f/YOUR_FORM_ID`). Until those IDs are replaced, client-side handlers open a **mailto** draft to `bryan.dunleavy@exprealty.com`.
 
 Hidden fields on funnel pages:
 
@@ -52,7 +52,7 @@ Hidden fields on funnel pages:
 
 ## SEO
 
-**No SEO work yet** — no sitemap, no structured data beyond basic meta descriptions, no Search Console setup in this pass. Add later when content and photos are final.
+Homepage includes canonical URL, Open Graph tags, `og.png`, and RealEstateAgent + Organization JSON-LD. Agent discovery files: `/llms.txt`, `/robots.txt`, `/sitemap.xml`.
 
 ## Design
 
