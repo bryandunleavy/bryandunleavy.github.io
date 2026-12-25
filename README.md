@@ -15,8 +15,8 @@ This repo is the source of truth for the personal hub (family, realtor story, co
 | Family | `family.html` | Story with Emily, gallery |
 | Realtor | `realtor.html` | Bio, services, testimonials, listings CTAs |
 | Community | `community.html` | Parade, AOH, St. Baldrick’s |
-| Buy | `buy.html` | Buyer intake form (`lead_type=Buyer`) |
-| Sell | `sell.html` | Valuation request (`lead_type=Seller`) |
+| Buy | `buy.html` | Buyer process, compensation, intake form (`lead_type=Buyer`) |
+| Sell | `sell.html` | Seller process, compensation, valuation request (`lead_type=Seller`) |
 
 Also present: `.nojekyll`, `CNAME` → `bryandunleavy.com`, `images/`, `llms.txt`, `robots.txt`, `sitemap.xml`, `og.png`.
 
@@ -48,6 +48,8 @@ npm test
 ## Booking and contact
 
 The homepage contact section and header/hero CTAs send people to **[https://book.bryandunleavy.com](https://book.bryandunleavy.com)** for a 15-minute consult call, a 30-minute consult call, or a 60-minute showing. Direct contact remains phone/text `864-357-5375` and email `bryan.dunleavy@exprealty.com`.
+
+Buy, Sell, the homepage, `llms.txt`, and the Worker Markdown homepage describe the working process and state that commissions and broker compensation are fully negotiable and not set by law. Terms are agreed in writing: a listing agreement for sellers, and a written buyer representation agreement before touring homes. No standard commission rate or fee is published.
 
 Buy and Sell still post to Formspree placeholders (`https://formspree.io/f/YOUR_FORM_ID`). Until those IDs are replaced, client-side handlers open a **mailto** draft to `bryan.dunleavy@exprealty.com`.
 
