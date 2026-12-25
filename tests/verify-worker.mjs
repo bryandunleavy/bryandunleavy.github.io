@@ -156,6 +156,7 @@ const child = spawn(
   ["wrangler", "dev", "--ip", HOST, "--port", String(PORT), "--local"],
   {
     stdio: ["ignore", "pipe", "pipe"],
+    detached: true,
     env: { ...process.env, WRANGLER_SEND_METRICS: "false" },
   },
 );
@@ -175,9 +176,19 @@ try {
   console.error(output);
   throw error;
 } finally {
-  child.kill("SIGTERM");
-  await Promise.race([once(child, "exit"), delay(5000)]);
-  if (child.exitCode === null) {
-    child.kill("SIGKILL");
+  if (child.pid) {
+    try {
+      process.kill(-child.pid, "SIGTERM");
+    } catch {
+      child.kill("SIGTERM");
+    }
+    await Promise.race([once(child, "exit"), delay(5000)]);
+    if (child.exitCode === null) {
+      try {
+        process.kill(-child.pid, "SIGKILL");
+      } catch {
+        child.kill("SIGKILL");
+      }
+    }
   }
 }
