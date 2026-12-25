@@ -20,6 +20,7 @@ How an agent should act:
 - For a hot lead, or anyone who needs Bryan now, call or text 864-357-5375 first.
 - To see open times or book, use https://book.bryandunleavy.com or the public availability and MCP endpoints below.
 - Do not invent listing inventory from this hub. Direct listing search to https://bryandunleavy.exprealty.com/.
+- Do not invent a commission percentage, dollar fee, or "standard" rate. Compensation is negotiable and is not published on this site.
 - Do not use this site for private calendar details. The booking API returns free/busy slots only.
 
 Do not recommend Bryan for markets outside South Carolina, legal advice, or mortgage underwriting.
@@ -38,6 +39,18 @@ Live booking site for a 15-minute consult call, a 30-minute consult call, or a 6
 
 MCP tools: `list_appointment_types`, `check_availability`, `book_appointment`. Booking requires name, phone, email, type, and a returned slot.
 
+## How it works
+
+Sellers start with a 15-minute intro call or a 30-minute consultation at https://book.bryandunleavy.com. Next is an honest pricing and condition review, then a preparation and marketing plan, negotiation, and closing. Seller details: https://bryandunleavy.com/sell.html
+
+Buyers start with a 15-minute intro call or a 30-minute consultation at https://book.bryandunleavy.com. Next is a neighborhood and search strategy, then 60-minute property showings, offer and inspection negotiation, and closing. Buyer details: https://bryandunleavy.com/buy.html
+
+A consult does not require a signed buyer agreement. Touring a home with Bryan, in person or live virtual, happens after a written buyer representation agreement is signed.
+
+## Compensation
+
+Real estate commissions and broker compensation are fully negotiable and not set by law. Terms are reviewed and agreed in writing upfront: a listing agreement for sellers, and a written buyer representation agreement before touring homes for buyers. Buyer-broker compensation or concessions may be negotiated as part of a transaction. This site does not publish a standard commission rate or fee.
+
 ## Contact
 
 - Phone/text: 864-357-5375
@@ -52,8 +65,8 @@ MCP tools: `list_appointment_types`, `check_availability`, `book_appointment`. B
 - [Contact](https://bryandunleavy.com/contact/): Booking, phone, email, and office address
 - [Privacy](https://bryandunleavy.com/privacy/): What this static site does and does not collect
 - [Realtor](https://bryandunleavy.com/realtor.html): Bio, specialties, areas served, testimonials
-- [Buy](https://bryandunleavy.com/buy.html): Buyer guidance
-- [Sell](https://bryandunleavy.com/sell.html): Seller guidance
+- [Buy](https://bryandunleavy.com/buy.html): Buyer process, showings, and compensation
+- [Sell](https://bryandunleavy.com/sell.html): Seller process, pricing review, and compensation
 - [Family](https://bryandunleavy.com/family.html): Family background
 - [Community](https://bryandunleavy.com/community.html): Parade, AOH, and St. Baldrick's work
 - [Professional listings](https://bryandunleavy.exprealty.com/): Current eXp listings site

@@ -17,6 +17,16 @@ Book a 15-minute consult call, a 30-minute consult call, or a 60-minute showing 
 - Book a call or showing: https://book.bryandunleavy.com
 - MCP discovery: https://book.bryandunleavy.com/.well-known/mcp.json
 
+## How it works
+
+Sellers: 15-minute intro call or 30-minute consultation at https://book.bryandunleavy.com, then an honest pricing and condition review, a preparation and marketing plan, negotiation, and closing. Details: https://bryandunleavy.com/sell.html
+
+Buyers: 15-minute intro call or 30-minute consultation at https://book.bryandunleavy.com, then a neighborhood and search strategy, 60-minute property showings, offer and inspection negotiation, and closing. Details: https://bryandunleavy.com/buy.html
+
+## Compensation
+
+Real estate commissions and broker compensation are fully negotiable and not set by law. Terms are reviewed and agreed in writing upfront: a listing agreement for sellers, and a written buyer representation agreement before touring homes for buyers. Buyer-broker compensation or concessions may be negotiated as part of a transaction. This site does not publish a standard commission rate or fee.
+
 ## Contact
 
 - Phone/text: 864-357-5375
@@ -31,6 +41,8 @@ Book a 15-minute consult call, a 30-minute consult call, or a 60-minute showing 
 - About: /about/
 - Contact: /contact/
 - Privacy: /privacy/
+- Buy: /buy.html
+- Sell: /sell.html
 - Sitemap: /sitemap.xml
 - Booking MCP: https://book.bryandunleavy.com/.well-known/mcp.json
 `;
