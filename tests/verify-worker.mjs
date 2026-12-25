@@ -141,8 +141,8 @@ async function runChecks() {
     "/privacy/",
     "/robots.txt",
     "/sitemap.xml",
-    "/buy.html",
-    "/sell.html",
+    "/buy",
+    "/sell",
     "/images/1.jpg",
     "/images/family-hero.jpg",
     "/signature-assets/profile.jpg",
@@ -163,21 +163,35 @@ async function runChecks() {
   assert(llmsBody.includes("https://bryandunleavy.com/buy.html"), "llms.txt missing buy page");
   assert(llmsBody.includes("https://bryandunleavy.com/sell.html"), "llms.txt missing sell page");
 
-  const buyPage = await request("/buy.html");
-  const buyBody = await buyPage.text();
-  assert(buyBody.includes("How buying with Bryan works"), "buy.html missing buyer process");
-  assert(buyBody.includes("written buyer representation agreement"), "buy.html missing buyer agreement");
-  assert(buyBody.includes("fully negotiable"), "buy.html missing negotiable compensation");
-  assert(buyBody.includes("not set by law"), "buy.html missing compensation-not-set-by-law");
-  assert(buyBody.includes("https://book.bryandunleavy.com"), "buy.html missing booking URL");
+  const buyHtmlRedirect = await request("/buy.html");
+  assert(
+    buyHtmlRedirect.status === 307 || buyHtmlRedirect.status === 200,
+    `/buy.html status ${buyHtmlRedirect.status}`,
+  );
 
-  const sellPage = await request("/sell.html");
+  const buyPage = await request("/buy");
+  const buyBody = await buyPage.text();
+  assert(buyPage.status === 200, `/buy status ${buyPage.status}`);
+  assert(buyBody.includes("How buying with Bryan works"), "buy page missing buyer process");
+  assert(buyBody.includes("written buyer representation agreement"), "buy page missing buyer agreement");
+  assert(buyBody.includes("fully negotiable"), "buy page missing negotiable compensation");
+  assert(buyBody.includes("not set by law"), "buy page missing compensation-not-set-by-law");
+  assert(buyBody.includes("https://book.bryandunleavy.com"), "buy page missing booking URL");
+
+  const sellHtmlRedirect = await request("/sell.html");
+  assert(
+    sellHtmlRedirect.status === 307 || sellHtmlRedirect.status === 200,
+    `/sell.html status ${sellHtmlRedirect.status}`,
+  );
+
+  const sellPage = await request("/sell");
   const sellBody = await sellPage.text();
-  assert(sellBody.includes("How selling with Bryan works"), "sell.html missing seller process");
-  assert(sellBody.includes("written listing agreement"), "sell.html missing listing agreement");
-  assert(sellBody.includes("fully negotiable"), "sell.html missing negotiable compensation");
-  assert(sellBody.includes("not set by law"), "sell.html missing compensation-not-set-by-law");
-  assert(sellBody.includes("https://book.bryandunleavy.com"), "sell.html missing booking URL");
+  assert(sellPage.status === 200, `/sell status ${sellPage.status}`);
+  assert(sellBody.includes("How selling with Bryan works"), "sell page missing seller process");
+  assert(sellBody.includes("written listing agreement"), "sell page missing listing agreement");
+  assert(sellBody.includes("fully negotiable"), "sell page missing negotiable compensation");
+  assert(sellBody.includes("not set by law"), "sell page missing compensation-not-set-by-law");
+  assert(sellBody.includes("https://book.bryandunleavy.com"), "sell page missing booking URL");
 
   const headMarkdown = await request("/", { method: "HEAD", accept: "text/markdown" });
   assert(headMarkdown.status === 200, `HEAD / markdown status ${headMarkdown.status}`);
