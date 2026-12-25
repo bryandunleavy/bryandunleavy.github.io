@@ -35,6 +35,16 @@ python -m http.server 8000
 # open http://localhost:8000
 ```
 
+## Cloudflare Workers
+
+The same static files deploy to Cloudflare Workers. `.assetsignore` keeps `.git`, Worker source, and other non-public files out of the uploaded assets. `src/worker.js` serves Markdown when a request to `/` or a missing path sends `Accept: text/markdown`, and otherwise returns the existing HTML and static files.
+
+```bash
+npm install
+npx wrangler dev
+npm test
+```
+
 ## Booking and contact
 
 The homepage contact section and header/hero CTAs send people to **[https://book.bryandunleavy.com](https://book.bryandunleavy.com)** for a 15-minute consult call, a 30-minute consult call, or a 60-minute showing. Direct contact remains phone/text `864-357-5375` and email `bryan.dunleavy@exprealty.com`.

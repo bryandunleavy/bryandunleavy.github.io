@@ -1,0 +1,25 @@
+# Version control and CI
+.git
+.gitignore
+.github
+.gitattributes
+**/.gitattributes
+
+# Dependencies and local tooling
+node_modules
+.wrangler
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+
+# Worker source, config, tests, and docs (not public site files)
+src
+tests
+wrangler.jsonc
+wrangler.toml
+package.json
+package-lock.json
+README.md
+.assetsignore
+.nojekyll
