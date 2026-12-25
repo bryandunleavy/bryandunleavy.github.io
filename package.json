@@ -1,0 +1,13 @@
+{
+  "name": "bryandunleavy-github-io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node tests/verify-worker.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.54.0"
+  }
+}
